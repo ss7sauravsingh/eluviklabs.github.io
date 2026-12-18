@@ -203,7 +203,7 @@ nav a:is(:hover, [aria-current="page"]) { color: var(--mint); }
 .build-card { padding: 26px; }
 .build-card h3 { margin: 19px 0 8px; }
 .build-card p, .web-app-card p { font-size: .97rem; }
-.build-card-icon, .founder-mark {
+.build-card-icon {
   display: grid;
   place-items: center;
   width: 46px;
@@ -216,8 +216,7 @@ nav a:is(:hover, [aria-current="page"]) { color: var(--mint); }
 .build-card-icon.mint { color: var(--mint); }
 .build-card-icon.amber { color: var(--amber); }
 .founder-card, .contact-panel { padding: clamp(25px, 4vw, 52px); }
-.founder-card { display: flex; gap: 32px; align-items: center; }
-.founder-mark { flex-shrink: 0; width: 84px; height: 84px; border-radius: 50%; font-weight: 750; font-size: 1.45rem; }
+.founder-card { display: block; }
 .founder-copy h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); margin: 10px 0; }
 .founder-copy p { max-width: 66ch; }
 .founder-link { display: inline-block; margin-top: 16px; font-weight: 650; }
@@ -331,8 +330,6 @@ nav a:is(:hover, [aria-current="page"]) { color: var(--mint); }
   .build-card { display: grid; grid-template-columns: auto 1fr; column-gap: 16px; }
   .build-card-icon { grid-row: span 2; }
   .build-card h3 { margin: 1px 0 6px; }
-  .founder-card { align-items: start; gap: 18px; }
-  .founder-mark { width: 56px; height: 56px; font-size: 1.1rem; }
   .footer-top, .footer-bottom { align-items: start; flex-direction: column; }
   .footer-top nav { gap: 0 20px; }
   .footer-bottom { gap: 4px; }
@@ -349,7 +346,6 @@ nav a:is(:hover, [aria-current="page"]) { color: var(--mint); }
   .data-table:not(.permissions) td:nth-child(2)::before { content: "Examples"; }
   .data-table:not(.permissions) td:nth-child(3)::before { content: "Purposes"; }
   .data-table td::before { display: block; font-weight: 650; color: var(--ink); }
-  .founder-card { flex-direction: column; }
   .contact-action .button { width: 100%; }
 }
 @media (max-width: 390px) {
