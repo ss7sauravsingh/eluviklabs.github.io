@@ -1,6 +1,6 @@
 # Eluvik Labs website
 
-Lightweight static studio portfolio for **Eluvik Labs**, built with semantic HTML, CSS and minimal vanilla JavaScript. It is designed for the public GitHub Pages repository `eluviklabs/eluviklabs.github.io` and the URL <https://eluviklabs.github.io/>.
+Lightweight static studio portfolio for **Eluvik Labs**, built with semantic HTML, CSS and minimal vanilla JavaScript. It is designed for the public GitHub Pages repository `ss7sauravsingh/eluviklabs.github.io` and the URL <https://eluviklabs.live/>.
 
 ## Included
 
@@ -9,7 +9,7 @@ Lightweight static studio portfolio for **Eluvik Labs**, built with semantic HTM
 - One contact and support section at `/#contact` for all products. The legacy `/support/` URL redirects there.
 - Responsive mobile, tablet and desktop layouts
 - Original crystal-block SVG identity and social artwork
-- Detailed Google Play / AdMob privacy policy at `/privacy/`
+- Shared mobile app and game privacy policy at `/privacy/`
 - `/privacy.html` compatibility redirect
 - Custom 404 page, Open Graph metadata, sitemap and robots.txt
 - No trackers, cookies, analytics scripts, frameworks or package dependencies
@@ -32,12 +32,12 @@ Open <http://localhost:8080/>. Check the mobile menu, theme switch, privacy cont
 
 ## Publish with GitHub Pages
 
-1. Create or open the public repository `eluviklabs/eluviklabs.github.io`.
+1. Create or open the public repository `ss7sauravsingh/eluviklabs.github.io`.
 2. Commit these files to the `main` branch and push them to GitHub.
 3. Open **Repository Settings → Pages**.
 4. Under **Build and deployment**, select **GitHub Actions**.
 5. Run the included **Deploy GitHub Pages** workflow, or push to `main`.
-6. Verify the site at <https://eluviklabs.github.io/> and the policy at <https://eluviklabs.github.io/privacy/>.
+6. Verify the site at <https://eluviklabs.live/> and the policy at <https://eluviklabs.live/privacy/>.
 
 The deployment workflow is stored in [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml). The `.nojekyll` file prevents Jekyll processing.
 
@@ -45,10 +45,12 @@ The deployment workflow is stored in [`.github/workflows/deploy.yml`](.github/wo
 
 Version 2 reminder: add a valid `app-ads.txt` file at the repository root after the real AdMob publisher ID is available. It must be publicly reachable at:
 
-<https://eluviklabs.github.io/app-ads.txt>
+<https://eluviklabs.live/app-ads.txt>
 
 Do not publish a placeholder publisher ID. Confirm that the file content matches the authorized-seller entry shown in the AdMob account.
 
 ## Privacy maintenance
 
-The policy currently documents Block IQ Pro (`com.blockiqpro.game`), Google Mobile Ads, Google UMP, device permissions and local Jetpack DataStore data. Update it before releasing any future app that introduces accounts, cloud sync, new SDKs, new permissions or materially different data practices. Keep it consistent with the Google Play Data safety form.
+Use `https://eluviklabs.live/privacy/` for mobile apps and games covered by the policy. The policy excludes websites and browser tools.
+
+Before releasing an app, verify its actual permissions, data flows, SDKs, recipients, retention periods, safeguards, consent and deletion controls. Confirm the commitments around wellness information, children, advertising and AI. Keep the shared URL and make differences between apps clear on the same page. Match disclosures to the in-app notices and store privacy forms. Set the effective date after review.
