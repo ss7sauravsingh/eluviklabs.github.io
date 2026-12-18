@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eluviklabs.github.io/sitemap.xml

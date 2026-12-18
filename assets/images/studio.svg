@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <radialGradient id="aura">
+      <stop stop-color="#298bff" stop-opacity=".32"/><stop offset="1" stop-color="#186eff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x2="1" y2=".3">
+      <stop stop-color="#548eff"/><stop offset=".5" stop-color="#c4f8ff"/><stop offset="1" stop-color="#47f4be"/>
+    </linearGradient>
+    <linearGradient id="lid" x2=".9" y2=".7">
+      <stop stop-color="#3684ff"/><stop offset=".54" stop-color="#64bcff"/><stop offset="1" stop-color="#78f8dc"/>
+    </linearGradient>
+    <linearGradient id="left" x2=".75" y2="1">
+      <stop stop-color="#598bff"/><stop offset=".52" stop-color="#2158da"/><stop offset="1" stop-color="#10295e"/>
+    </linearGradient>
+    <linearGradient id="right" x1="1" x2=".4" y2="1">
+      <stop stop-color="#35e8c9"/><stop offset=".45" stop-color="#0897a7"/><stop offset="1" stop-color="#104472"/>
+    </linearGradient>
+    <linearGradient id="base">
+      <stop stop-color="#152b60"/><stop offset=".49" stop-color="#2665ba"/><stop offset=".51" stop-color="#134079"/><stop offset="1" stop-color="#11626e"/>
+    </linearGradient>
+    <linearGradient id="tile" x2=".65" y2="1">
+      <stop stop-color="#284467"/><stop offset="1" stop-color="#0d192f"/>
+    </linearGradient>
+    <pattern id="dots" width="14" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".85" fill="#d0faff"/><circle cx="9" cy="6" r=".85" fill="#d0faff"/>
+    </pattern>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <g id="platform" stroke="url(#edge)">
+      <path d="M154 290v12q0 5 8 9l127 68q11 6 22 0l127-68q8-4 8-9v-12" fill="url(#base)"/>
+      <path d="m162 281 127-68q11-6 22 0l127 68q16 9 0 18l-127 68q-11 6-22 0l-127-68q-16-9 0-18Z" fill="#102b54" stroke-width="1.7"/>
+      <path d="m168 290 132-71 132 71-132 71Z" fill="url(#dots)" fill-opacity=".5" stroke-opacity=".32"/>
+    </g>
+    <g id="badge">
+      <rect x="-36" y="-30" width="72" height="72" rx="20" fill="#08152b" stroke="currentColor" stroke-opacity=".5"/>
+      <rect x="-36" y="-36" width="72" height="72" rx="20" fill="url(#tile)" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M-25-30h41q14 0 14 14" stroke="white" stroke-opacity=".15"/>
+    </g>
+    <path id="spark" d="M0-7Q0 0 6 0Q0 0 0 7Q0 0-6 0Q0 0 0-7" fill="currentColor" stroke="currentColor"/>
+  </defs>
+  <ellipse cx="300" cy="225" rx="294" ry="220" fill="url(#aura)"/>
+  <g stroke="#669ce2">
+    <ellipse cx="300" cy="220" rx="274" ry="110" transform="rotate(-21 300 220)" opacity=".38"/>
+    <ellipse cx="300" cy="220" rx="270" ry="127" transform="rotate(23 300 220)" opacity=".35" stroke-dasharray="3 7"/>
+    <circle cx="300" cy="220" r="194" opacity=".17"/>
+  </g>
+  <use href="#platform" y="31" opacity=".58"/>
+  <use href="#platform" y="16" opacity=".82"/>
+  <use href="#platform"/>
+  <path d="m197 290 103-55 103 55-103 55Z" stroke="url(#edge)" stroke-width="3" filter="url(#glow)"/>
+  <path d="m197 290 103-55 103 55-103 55Z" stroke="url(#edge)" stroke-width="1.4"/>
+  <ellipse cx="300" cy="288" rx="86" ry="32" fill="#40cdff" opacity=".26" filter="url(#glow)"/>
+  <g stroke-width="2">
+    <path d="m300 59 102 57-102 57-102-57Z" fill="url(#lid)" stroke="#cbfaff"/>
+    <path d="m198 116 102 57v118l-102-57Z" fill="url(#left)" stroke="#75baff"/>
+    <path d="m300 173 102-57v118l-102 57Z" fill="url(#right)" stroke="#60ecd9"/>
+    <path d="m198 116 102 57 102-57m-102 57v118" stroke="#d8ffff"/>
+    <path d="m300 70 82 46-82 46-82-46Z" stroke="white" opacity=".34"/>
+    <path d="m209 136 80 44v92l-80-44Zm102 44 80-44v92l-80 44Z" stroke="#bce6ff" stroke-width="1" opacity=".42"/>
+    <path d="m229 170 37 21v42l-37-21Z" fill="#ffad5e" stroke="#ffb366" filter="url(#glow)"/>
+    <path d="m229 170 37 21v42l-37-21Z" fill="#ffad5e" stroke="#ffdfaa"/>
+    <path d="m326 230 50-28m-50 16 50-28m-50 16 50-28" stroke="#89ffeb" opacity=".54"/>
+  </g>
+  <g transform="translate(114 110) rotate(-12)" color="#8bc1ff">
+    <use href="#badge"/><path d="m-11-9-10 9 10 9m22-18 10 9-10 9M5-15-5 15" stroke="currentColor" stroke-width="4"/>
+  </g>
+  <g transform="translate(481 95) rotate(12)" color="#67f4ce">
+    <use href="#badge"/>
+    <path d="M-20 13q-4-2-1-13l2-7q2-8 10-7l9 2 9-2q8-1 10 7l2 7q4 14-4 14-3 0-10-8H-7q-8 10-13 7ZM-14-3h9m-4.5-4.5v9M9 0h.5M14-5h.5" stroke="currentColor" stroke-width="3.2"/>
+  </g>
+  <g transform="translate(504 301) rotate(-9)" color="#ffc383">
+    <use href="#badge"/><g stroke="currentColor" stroke-width="3.2"><rect x="-12" y="-20" width="24" height="40" rx="5"/><path d="M-4-15h8M-2 14h4"/></g>
+  </g>
+  <use href="#spark" x="196" y="63" color="#6fffd8"/><use href="#spark" x="420" y="218" color="#d8ffff"/>
+  <use href="#spark" x="93" y="279" color="#9fcfff"/><use href="#spark" x="369" y="44" color="#85bfff"/>
+  <circle cx="152" cy="348" r="5" fill="#ffb667"/><circle cx="552" cy="166" r="4" fill="#77aaff"/>
+  <circle cx="62" cy="217" r="3" fill="#78b1ff"/><circle cx="424" cy="369" r="3" fill="#76edcf"/>
+</svg>
