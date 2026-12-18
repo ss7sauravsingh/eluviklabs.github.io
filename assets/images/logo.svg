@@ -1,1 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t"><title id="t">Eluvik Labs crystal block</title><defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="8" y1="5" x2="56" y2="59"><stop stop-color="#70A9FF"/><stop offset=".52" stop-color="#64DCB0"/><stop offset="1" stop-color="#FFAB65"/></linearGradient></defs><path d="m32 4 24 14v28L32 60 8 46V18Z" fill="#0d1b30" stroke="url(#g)" stroke-width="3"/><path d="m32 14 15 9v18l-15 9-15-9V23Z" fill="none" stroke="#70A9FF" stroke-width="3"/><path d="m17 23 15 9 15-9M32 32v18" fill="none" stroke="#64DCB0" stroke-width="3" stroke-linejoin="round"/><path d="M23 37h9v9h-9z" fill="#FFAB65"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="60 60 392 392" role="img" aria-labelledby="name">
+  <title id="name">Eluvik Labs</title>
+  <defs>
+    <linearGradient id="blue" x2=".9" y2="1">
+      <stop stop-color="#94c1ff"/><stop offset="1" stop-color="#5088ee"/>
+    </linearGradient>
+    <linearGradient id="mint" x2=".9" y2="1">
+      <stop stop-color="#83f2d6"/><stop offset="1" stop-color="#32ae94"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="1" y2=".8">
+      <stop stop-color="#ffe48c"/><stop offset="1" stop-color="#f6a72b"/>
+    </linearGradient>
+  </defs>
+  <path d="M256 69 418 162.5v187L256 443 94 349.5v-187Z" fill="#0b162b" stroke="#73adff" stroke-width="7"/>
+  <path d="M256 85 404 170.5v171L256 427 108 341.5v-171Z" fill="none" stroke="#72eed1" stroke-width="2"/>
+  <g fill="url(#blue)" stroke="#bddaff" stroke-width="1.5">
+    <rect x="178" y="164" width="45" height="186" rx="6"/>
+    <rect x="235" y="164" width="99" height="46" rx="6"/>
+    <rect x="235" y="234" width="79" height="46" rx="6" fill="url(#mint)" stroke="#a5ffeb"/>
+    <rect x="235" y="303" width="99" height="46" rx="6" fill="url(#gold)" stroke="#ffebac"/>
+  </g>
+  <path d="M186 171h29m29 0h82m-82 69h61m-61 70h82" fill="none" stroke="white" stroke-width="5" stroke-linecap="round"/>
+  <path d="M351 113Q356 144 386 149Q356 154 351 184Q346 154 316 149Q346 144 351 113" fill="white"/>
+</svg>

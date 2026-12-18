@@ -8,7 +8,7 @@ Lightweight static studio portfolio for **Eluvik Labs**, built with semantic HTM
 - Dark and light themes saved in browser storage when available
 - One contact and support section at `/#contact` for all products. The legacy `/support/` URL redirects there.
 - Responsive mobile, tablet and desktop layouts
-- Original crystal-block SVG identity and social artwork
+- Eluvik Labs hexagonal E logo, SVG favicon and social artwork
 - Shared mobile app and game privacy policy at `/privacy/`
 - `/privacy.html` compatibility redirect
 - Custom 404 page, Open Graph metadata, sitemap and robots.txt
